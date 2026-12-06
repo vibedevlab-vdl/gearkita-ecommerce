@@ -1,0 +1,286 @@
+[
+  {
+    "id": "P01",
+    "title": "Beranda (Pengunjung dan Pelanggan)"
+  },
+  {
+    "id": "P02",
+    "title": "Pencarian Global"
+  },
+  {
+    "id": "P03",
+    "title": "Hub Kategori"
+  },
+  {
+    "id": "P04",
+    "title": "Landing Rental Kamera"
+  },
+  {
+    "id": "P05",
+    "title": "Landing Rental Livestreaming"
+  },
+  {
+    "id": "P06",
+    "title": "Landing Rental Camping"
+  },
+  {
+    "id": "P07",
+    "title": "Detail Unit Rental (template bersama semua rental)"
+  },
+  {
+    "id": "P08",
+    "title": "Kalender dan Ketersediaan Rental"
+  },
+  {
+    "id": "P09",
+    "title": "Detail Paket Rental"
+  },
+  {
+    "id": "P10",
+    "title": "Keranjang Rental"
+  },
+  {
+    "id": "P11",
+    "title": "Checkout Rental"
+  },
+  {
+    "id": "P12",
+    "title": "Pesanan Rental / Detail Pembayaran"
+  },
+  {
+    "id": "P13",
+    "title": "Pelacakan Persiapan dan Pengambilan Unit"
+  },
+  {
+    "id": "P14",
+    "title": "Bukti Serah Terima Rental"
+  },
+  {
+    "id": "P15",
+    "title": "Rental Aktif / Perpanjangan"
+  },
+  {
+    "id": "P16",
+    "title": "Pengembalian dan Pemeriksaan Kondisi"
+  },
+  {
+    "id": "P17",
+    "title": "Riwayat Rental"
+  },
+  {
+    "id": "P18",
+    "title": "Landing Penjualan Produk"
+  },
+  {
+    "id": "P19",
+    "title": "Detail Produk Penjualan"
+  },
+  {
+    "id": "P20",
+    "title": "Keranjang Belanja"
+  },
+  {
+    "id": "P21",
+    "title": "Checkout Penjualan"
+  },
+  {
+    "id": "P22",
+    "title": "Pelacakan Pesanan Penjualan"
+  },
+  {
+    "id": "P23",
+    "title": "Landing Jasa Service"
+  },
+  {
+    "id": "P24",
+    "title": "Pilih Jenis Servis"
+  },
+  {
+    "id": "P25",
+    "title": "Formulir Permintaan Servis"
+  },
+  {
+    "id": "P26",
+    "title": "Jadwal Penyerahan dan Biaya Pemeriksaan"
+  },
+  {
+    "id": "P27",
+    "title": "Pelacakan Tiket Servis"
+  },
+  {
+    "id": "P28",
+    "title": "Persetujuan Estimasi Servis"
+  },
+  {
+    "id": "P29",
+    "title": "Hasil Servis dan Garansi Pekerjaan"
+  },
+  {
+    "id": "P30",
+    "title": "Halaman Promo dan Voucher"
+  },
+  {
+    "id": "P31",
+    "title": "Favorit / Simpan Produk"
+  },
+  {
+    "id": "P32",
+    "title": "Pesanan Saya (Gabungan)"
+  },
+  {
+    "id": "P33",
+    "title": "Notifikasi"
+  },
+  {
+    "id": "P34",
+    "title": "Profil dan Pengaturan Akun"
+  },
+  {
+    "id": "P35",
+    "title": "Pusat Bantuan dan Pengaduan"
+  },
+  {
+    "id": "P36",
+    "title": "Ulasan dan Penilaian"
+  },
+  {
+    "id": "P37",
+    "title": "Kebijakan, Tentang Kami, dan Kontak"
+  },
+  {
+    "id": "A01",
+    "title": "Masuk ke Akun"
+  },
+  {
+    "id": "A02",
+    "title": "Buat Akun"
+  },
+  {
+    "id": "A03",
+    "title": "Verifikasi Nomor HP / Email"
+  },
+  {
+    "id": "A04",
+    "title": "Lengkapi Data Identitas"
+  },
+  {
+    "id": "A05",
+    "title": "Informasi Privasi Sebelum Unggah Dokumen"
+  },
+  {
+    "id": "A06",
+    "title": "Unggah Foto KTP"
+  },
+  {
+    "id": "A07",
+    "title": "Selfie dan Pemeriksaan Kehadiran (Liveness)"
+  },
+  {
+    "id": "A08",
+    "title": "Hubungkan Akun Media Sosial"
+  },
+  {
+    "id": "A09",
+    "title": "Tinjau Data Sebelum Kirim"
+  },
+  {
+    "id": "A10",
+    "title": "Status Verifikasi Menunggu Review"
+  },
+  {
+    "id": "A11",
+    "title": "Revisi / Penolakan / Banding"
+  },
+  {
+    "id": "A12",
+    "title": "Keamanan, Perubahan Data, dan Cabut Akses"
+  },
+  {
+    "id": "AD01",
+    "title": "Dashboard Utama"
+  },
+  {
+    "id": "AD02",
+    "title": "Kelola Kategori & Subkategori"
+  },
+  {
+    "id": "AD03",
+    "title": "Katalog Rental"
+  },
+  {
+    "id": "AD04",
+    "title": "Detail Unit Fisik & Kondisi"
+  },
+  {
+    "id": "AD05",
+    "title": "Kalender Ketersediaan dan Pencegahan Bentrok"
+  },
+  {
+    "id": "AD06",
+    "title": "Pesanan Rental dan Serah Terima"
+  },
+  {
+    "id": "AD07",
+    "title": "Paket Rental"
+  },
+  {
+    "id": "AD08",
+    "title": "Produk Penjualan"
+  },
+  {
+    "id": "AD09",
+    "title": "Inventaris Penjualan"
+  },
+  {
+    "id": "AD10",
+    "title": "Pesanan Penjualan dan Pengiriman"
+  },
+  {
+    "id": "AD11",
+    "title": "Tiket Jasa Servis"
+  },
+  {
+    "id": "AD12",
+    "title": "Penjadwalan Teknisi & Pekerjaan"
+  },
+  {
+    "id": "AD13",
+    "title": "Antrian Verifikasi Identitas"
+  },
+  {
+    "id": "AD14",
+    "title": "Riwayat dan Banding Verifikasi"
+  },
+  {
+    "id": "AD15",
+    "title": "Database Pelanggan (Operasional)"
+  },
+  {
+    "id": "AD16",
+    "title": "Pembayaran, Deposit, dan Refund"
+  },
+  {
+    "id": "AD17",
+    "title": "Laporan Bisnis"
+  },
+  {
+    "id": "AD18",
+    "title": "Promo, Banner, dan Konten"
+  },
+  {
+    "id": "AD19",
+    "title": "Ulasan, Komplain, dan Customer Support"
+  },
+  {
+    "id": "AD20",
+    "title": "Tim, Role, dan Keamanan"
+  },
+  {
+    "id": "AD21",
+    "title": "Pengaturan Toko & Kebijakan"
+  },
+  {
+    "id": "AD22",
+    "title": "Audit Log, Insiden, dan Backup Operasional"
+  }
+]

@@ -1,0 +1,27 @@
+# robots.txt for GearKita / Nosandjayo Palu
+User-agent: *
+Allow: /
+Allow: /e-commerce/index.php
+Allow: /e-commerce/public/
+Allow: /e-commerce/assets/
+
+# Restrict sensitive customer and management endpoints from search crawlers
+Disallow: /e-commerce/index.php?page=admin
+Disallow: /e-commerce/index.php?page=account
+Disallow: /e-commerce/index.php?page=security
+Disallow: /e-commerce/index.php?page=verification
+Disallow: /e-commerce/index.php?page=identity
+Disallow: /e-commerce/index.php?page=documents
+Disallow: /e-commerce/index.php?page=social
+Disallow: /e-commerce/index.php?page=checkout
+Disallow: /e-commerce/api/admin
+Disallow: /e-commerce/.runtime/
+Disallow: /e-commerce/tests/
+Disallow: /e-commerce/scripts/
+
+# Crawl-delay for crawler politeness
+Crawl-delay: 1
+
+# Professional Sitemap declaration
+Sitemap: http://localhost/e-commerce/sitemap.xml
+

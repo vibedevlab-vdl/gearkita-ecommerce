@@ -1,0 +1,31 @@
+Options -Indexes
+DirectoryIndex index.php
+# Development XAMPP contains demonstration accounts and an outdated runtime.
+# Only replace this rule when the production deployment checklist is satisfied.
+Require local
+ServerSignature Off
+LimitRequestBody 6291456
+<IfModule php_module>
+    php_flag display_errors Off
+    php_flag display_startup_errors Off
+    php_flag session.upload_progress.enabled Off
+    php_value upload_max_filesize 5M
+    php_value post_max_size 6M
+    php_value max_file_uploads 1
+</IfModule>
+<IfModule mod_headers.c>
+    Header always unset X-Powered-By
+    Header onsuccess unset X-Content-Type-Options
+    Header onsuccess unset Referrer-Policy
+    Header always set X-Content-Type-Options "nosniff"
+    Header always setifempty X-Frame-Options "DENY"
+    Header always set Referrer-Policy "no-referrer"
+</IfModule>
+<FilesMatch "^(package.*\.json|tsconfig.*\.json|vite\.config.*|.*\.md|.*\.log|.*\.sqlite.*|.*\.sql|\.env.*)$">
+Require all denied
+</FilesMatch>
+RewriteEngine On
+RewriteRule (^|/)\. - [F,L]
+RewriteRule ^(?:storage|docs|tests|scripts|app|src|database|node_modules)(?:/|$) - [F,L,NC]
+RewriteRule ^api/(?!index\.php$) - [F,L,NC]
+RewriteRule \.(?:bak|old|orig|save|swp|zip|tar|gz|sql|log|ini|conf|env)$ - [F,L,NC]
